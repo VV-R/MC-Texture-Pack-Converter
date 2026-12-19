@@ -5,7 +5,7 @@ items = Layout(
     layout = [
         ['leather_helmet', 'chainmail_helmet', 'iron_helmet', 'diamond_helmet', 'golden_helmet', 'flint_and_steel', 'flint', 'coal', 'string', 'wheat_seeds', 'apple', 'golden_apple', 'egg', 'sugar', 'snowball', ''],
         ['leather_chestplate', 'chainmail_chestplate', 'iron_chestplate', 'diamond_chestplate', 'golden_chestplate', 'bow', 'brick', 'iron_ingot', 'feather', 'wheat', 'painting', 'sugar_cane', 'bone', '', 'slime_ball', ''],
-        ['leather_leggings', 'chainmail_leggings', 'iron_leggings', 'diamond_leggings', 'golden_leggings', 'arrow', '', 'gold_ingot', 'gunpowder', 'bread', 'oak_sign', 'oak_door', '', '', '', ''],
+        ['leather_leggings', 'chainmail_leggings', 'iron_leggings', 'diamond_leggings', 'golden_leggings', 'arrow', '', 'gold_ingot', 'gunpowder', 'bread', 'oak_sign', 'oak_door', 'iron_door', '', '', ''],
         ['leather_boots', 'chainmail_boots', 'iron_boots', 'diamond_boots', 'golden_boots', 'stick', '', 'diamond', 'redstone', 'clay_ball', 'paper', 'book', 'map', '', '', ''],
         ['wooden_sword', 'stone_sword', 'iron_sword', 'diamond_sword', 'golden_sword', 'fishing_rod', '', 'bowl', 'mushroom_stew', 'glowstone_dust', 'bucket', 'water_bucket', 'lava_bucket', 'milk_bucket', 'ink_sac', 'gray_dye'],
         ['wooden_shovel', 'stone_shovel', 'iron_shovel', 'diamond_shovel', 'golden_shovel', 'fishing_rod_cast', 'repeater', 'porkchop', 'cooked_beef', '', '', '', 'cookie', 'shears', 'red_dye', 'pink_dye'],
@@ -24,7 +24,6 @@ items = Layout(
 
 '''
 Fix list:
-iron door
 sign
 compass
 clock
