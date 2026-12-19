@@ -23,6 +23,19 @@ items = Layout(
 )
 
 '''
+Notes:
+    "fish" is removed in newer versions of Minecraft in favor of the newer
+    more specific kinds, like Salmon or Cod.
+
+    In modern Minecraft every compass has a texture for every indiviual direction
+    it can point to. In old Minecraft it has just one with the pointer being
+    added later. So copying the compass texture is harder and requires a more
+    sophisticated solution.
+
+    The same thing goes for the clock as with the compass, but with time
+    indicator.
+
+
 Fix list:
 compass
 clock
