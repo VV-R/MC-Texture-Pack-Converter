@@ -24,7 +24,6 @@ items = Layout(
 
 '''
 Fix list:
-sign
 compass
 clock
 fish
