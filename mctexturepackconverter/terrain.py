@@ -18,6 +18,6 @@ terrain = Layout(
         ['sandstone', 'purple_wool', 'magenta_wool', 'detector_rail'],
         ['sandstone_bottom', 'cyan_wool', 'orange_wool'],
         ['', 'light_gray_wool'],
-        ['']
+        list('destroy_stage_' + str(i) for i in range(10))
     ]
 )
